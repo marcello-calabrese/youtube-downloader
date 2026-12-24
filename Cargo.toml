@@ -4,5 +4,21 @@ version = "0.1.0"
 edition = "2024"
 
 [dependencies]
-yt-dlp = { version = "2.11.2", features = ["cache-json"] }
-tokio = { version = "1", features = ["macros", "rt-multi-thread"] }
+async-channel = "2"
+dirs = "6"
+gpui-kit = "1.1.0"
+process-wrap = { version = "11.1", default-features = false, features = [
+    "std",
+    "job-object",
+    "creation-flags",
+    "kill-on-drop",
+] }
+serde = { version = "1", features = ["derive"] }
+# preserve_order keeps subtitle tracks in the order yt-dlp lists them (R18).
+serde_json = { version = "1", features = ["preserve_order"] }
+thiserror = "2"
+tracing = "0.1"
+tracing-subscriber = "0.3"
+
+[dev-dependencies]
+tempfile = "3"
