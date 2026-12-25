@@ -32,6 +32,13 @@ Settings and history are stored in `%APPDATA%\youtube-downloader`.
 
 Only download videos you have the right to save.
 
+## License
+
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+
 ## Installation files
 
-Download the latest installation files from the [GitHub Releases page](https://github.com/marcello-calabrese/youtube-downloader/releases).
+Download a Windows installer:
+
+- [Setup executable (.exe)](installer/youtube-downloader_0.1.0_x64-setup.exe)
+- [Windows Installer package (.msi)](installer/youtube-downloader_0.1.0_x64_en-US.msi)

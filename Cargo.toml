@@ -20,5 +20,19 @@ thiserror = "2"
 tracing = "0.1"
 tracing-subscriber = "0.3"
 
+# Installer settings for `cargo packager` (see README.md, "Build an installer").
+# The two tools are copied into `libs\` next to the app, where src/tools.rs looks for them.
+[package.metadata.packager]
+product-name = "YouTube Downloader"
+identifier = "com.marcellodichiera.youtubedownloader"
+description = "Download YouTube videos to your computer."
+authors = ["Marcello Dichiera"]
+out-dir = "dist"
+binaries = [{ path = "youtube-downloader", main = true }]
+resources = [
+    { src = "libs/yt-dlp.exe", target = "libs/yt-dlp.exe" },
+    { src = "libs/ffmpeg.exe", target = "libs/ffmpeg.exe" },
+]
+
 [dev-dependencies]
 tempfile = "3"
