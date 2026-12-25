@@ -31,3 +31,7 @@ cargo run --release
 Settings and history are stored in `%APPDATA%\youtube-downloader`.
 
 Only download videos you have the right to save.
+
+## Installation files
+
+Download the latest installation files from the [GitHub Releases page](https://github.com/marcello-calabrese/youtube-downloader/releases).
